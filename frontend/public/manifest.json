@@ -1,0 +1,56 @@
+{
+  "name": "Rakshak - Cyber Safety Platform",
+  "short_name": "Rakshak",
+  "description": "AI-powered cybercrime detection, scam analysis, and citizen safety platform for India",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#1386DC",
+  "orientation": "any",
+  "scope": "/",
+  "categories": ["safety", "utilities", "government"],
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Scam Detection",
+      "short_name": "Scam Check",
+      "url": "/chat",
+      "description": "Analyze text for scam indicators using AI"
+    },
+    {
+      "name": "Currency Scanner",
+      "short_name": "Scan Note",
+      "url": "/currency",
+      "description": "Verify Indian currency notes using camera"
+    },
+    {
+      "name": "Crime Heatmap",
+      "short_name": "Heatmap",
+      "url": "/map",
+      "description": "View India cybercrime heatmap with yearly data"
+    },
+    {
+      "name": "File Complaint",
+      "short_name": "Complaint",
+      "url": "/complaint",
+      "description": "File a cybercrime complaint"
+    }
+  ],
+  "prefer_related_applications": false
+}

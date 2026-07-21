@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: rakshak-backend
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DEBUG
+        value: "true"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ENCRYPT_KEY
+        generateValue: true
+      - key: INITIAL_ADMIN_PASSWORD
+        value: "rakshak2024"
+      - key: RAKSHAK_SKIP_NEO4J
+        value: "1"

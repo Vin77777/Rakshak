@@ -1,0 +1,31 @@
+{
+  "version": "4.0.0",
+  "trained_at": "2026-07-18T01:57:45.305718+00:00",
+  "training_samples": 320,
+  "base_samples": 320,
+  "scam_samples": 254,
+  "legit_samples": 66,
+  "cv_folds": 3,
+  "cv_accuracy": 0.9656,
+  "cv_accuracy_std": 0.0087,
+  "precision_legitimate": 0.9683,
+  "recall_legitimate": 0.9242,
+  "f1_legitimate": 0.9457,
+  "precision_scam": 0.9805,
+  "recall_scam": 0.9921,
+  "f1_scam": 0.9863,
+  "f1_weighted": 0.9779,
+  "accuracy": 0.9781,
+  "confusion_matrix": [
+    [
+      61,
+      5
+    ],
+    [
+      2,
+      252
+    ]
+  ],
+  "feature_count": 5000,
+  "model_hash": "ba6082d90750"
+}

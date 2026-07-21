@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+
+# Build output
+.next/
+out/
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Environment & secrets
+.env
+.env.local
+.env.production
+
+# Uploads & user data
+uploads/
+
+# Logs
+*.log
+frontend.log
+backend.log
+frontend_log.txt
+frontend_log2.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ML model cache
+backend/app/data_cache/

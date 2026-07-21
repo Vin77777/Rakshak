@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="24" fill="#030712"/>
+  <rect x="16" y="16" width="160" height="160" rx="16" fill="#0a0f1e" stroke="#06b6d4" stroke-width="2"/>
+  <circle cx="96" cy="72" r="28" fill="none" stroke="#06b6d4" stroke-width="3"/>
+  <path d="M96 44 L96 28 M96 100 L96 116 M68 72 L52 72 M124 72 L140 72" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/>
+  <path d="M76 108 L96 128 L116 108" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="96" y1="128" x2="96" y2="148" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
+  <text x="96" y="168" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#06b6d4" text-anchor="middle">DPSIP</text>
+</svg>
